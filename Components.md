@@ -1,13 +1,13 @@
 >Current modeling, might change in further versions...
 
 # Components
-Components are the heart of the *CMS*, especially the **Main** component which is responsible of creating the main tables and routers of the *CMS*, where other components may extend existing functionality of the **Main** component or add new ones.
+Components are the heart of the *CMS*, especially the **Main** component which is responsible for creating the main tables and routers of the *CMS*, where other components may extend existing functionality of the **Main** component or add new ones.
 
 ### Component Controller
 
-Every component should have a ```ComponentController``` class which implements ``IComponent`` interface or one of it descendants.
+Every component should have a ```ComponentController``` class which implements ``IComponent`` interface or one of its descendants.
 
-This class is used to register the component in the system and bootstrap its needed configuration at the startup of the server, so every component is responsible of its configuration. **Seperation of Concerns**
+This class is used to register the component in the system and bootstrap its needed configuration at the startup of the server, so every component is responsible for its configuration as a **Seperation of Concerns** principle.
 
 For example, the **Main** component implements ```IComponent``` interface which defines : 
 ```c#
